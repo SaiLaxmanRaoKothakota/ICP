@@ -1,6 +1,6 @@
 # Internship Work Portfolio
 
-## Full Stack Java Development & Generative AI --- Calfus Technologies Pvt. Ltd.
+## Full Stack Java Intern --- Calfus Technologies Pvt. Ltd.
 
 ------------------------------------------------------------------------
 
